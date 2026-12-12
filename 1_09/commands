@@ -1,2 +1,1 @@
-docker build -t exerc_volumenes .
-docker run -v "$(pwd)/service.log:/usr/src/app/text.log" exerc_volumenes
+docker run -v "$(pwd)/service.log:/usr/src/app/text.log" devopsdockeruh/simple-web-service
